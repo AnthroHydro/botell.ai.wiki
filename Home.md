@@ -6,8 +6,8 @@ Welcome to the costia wiki!
 2. We recommend using a virtual environment to manage this program's Python module dependencies. For the purposes of this tutorial, we will be using Anaconda. The download is free on Anaconda's website: [https://www.anaconda.com/](https://www.anaconda.com/). For instructions on Anaconda, consult the Conda documentation [here](https://conda.io/projects/conda/en/latest/index.html)
 2. Install Git if it is not already installed on your computer. The download page can be found [here](https://git-scm.com/downloads).
 3. Download Costia's source code. You can clone the repository with Git or download it directly from our GitHub page. To download from Github, navigate to the main directory and click on the "Code" button. Select "Download ZIP" from the dropdown menu. You can then extract the ZIP file and access the source code.
-4. Download Costia's Yolov8 weights, found here: [weights](https://github.com/AnthroHydro/costiabottles/releases/download/v1.0.0/bestbottle.pt).
-5. Move the .pt files to the same repository/folder as the yolo.py file.
+4. Download Costia's Yolov8 weights, found here: [weights](https://github.com/AnthroHydro/costiabottles/releases/download/v1.0.0/bottle_weights.pt).
+5. Move the .pt files to the same repository/folder as the bottledetector.py file.
 6. Create a virtual environment in Anaconda with Python. Open the Anaconda Prompt terminal, enter the command
 "conda create -n costia python=3.8"
 and you will create an environment called costia. Activate it with the command
