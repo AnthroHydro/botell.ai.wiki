@@ -8,7 +8,7 @@ Welcome to the _**botell.ai**_ wiki!
 4. Download _**botell.ai**_'s YOLOv8 weights, found here: [weights](https://github.com/AnthroHydro/costiabottles/releases/download/v1.0.0/bottle_weights.pt).
 5. Move the .pt files to the same directory/folder as the bottledetector.py file.
 6. Create a virtual environment in Anaconda with Python. Open the Anaconda Prompt terminal, enter the command
-"conda create -n _**botellai**_ python=3.8"
-and you will create an environment called _**botellai**_. Activate it with the command
-"conda activate _**botellai**_"
+"conda create -n _**botell.ai**_ python=3.8"
+and you will create an environment called _**botell.ai**_. Activate it with the command
+"conda activate _**botell.ai**_"
 7. Install the required python packages, navigate to the source code folder containing requirements.txt, and run the command "python -m pip install -r requirements.txt". Note that if you are using a Windows machine, you will need Microsoft Visual C++ 14.0 or greater. This can be obtained by adding Visual C++ Build Tools to Microsoft Visual Studio. If you need to install Visual Studio, download it [here](https://visualstudio.microsoft.com/downloads/)
